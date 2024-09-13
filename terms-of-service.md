@@ -1,1 +1,1 @@
-## Terms of Service
+## Use Agreement
