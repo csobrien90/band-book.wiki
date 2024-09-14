@@ -14,4 +14,5 @@ This page will serve as a hub/table of contents for navigating the documentation
 - [User Guide](https://github.com/csobrien90/band-book/wiki/User-Guide)
 - [Developer Guide](https://github.com/csobrien90/band-book/wiki/Developer-Guide)
 - [Design Guide](https://github.com/csobrien90/band-book/wiki/Design-Guide)
+- [API Reference](https://github.com/csobrien90/band-book/wiki/API-Reference)
 - [Terms of Service](https://github.com/csobrien90/band-book/wiki/terms-of-service)
