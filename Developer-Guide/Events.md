@@ -1,1 +1,1 @@
-## Identify, document, and implement all events requiring user notifications #14
+## Identify, document, and implement all events requiring user notifications
