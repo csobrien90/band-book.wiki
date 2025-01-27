@@ -19,7 +19,8 @@ Because this application is local first, the data model is a JSON object that is
         {
           id: "85a3f956-3a0b-45e1-bbf9-8da814ac8dcb",
           time: 163.471309039939,
-          title: "Pass the Peas"
+          title: "Pass the Peas",
+		  notes: "A funky tune by James Brown"
         },
         {
           id: "d4a65820-0c88-4b08-b903-dd0f78b1defc",
@@ -78,20 +79,49 @@ Because this application is local first, the data model is a JSON object that is
 }
 ```
 
-**The song sources are stored as blobs in a separate `songSrcs` object store to avoid bloating the main `songs` object store and improve performance during metadata sync processes. During export, the song sources are converted to base64 strings and stored in the `src` property of each song object.*
+**The song sources are stored as ArrayBuffers in a separate `songSrcs` object store to avoid bloating the main `songs` object store and improve performance during metadata sync processes. During export, the song sources are converted to base64 strings and stored in the `src` property of each song object.*
 
 ## Classes
 
 - BandBook
-- LoopManager
 - Marker
 - MarkerList
+- Modal
 - Notification
 - Player
+- SegmentManager
+- SettingsManager
 - Song
 - SyncManager
 - Workspace
 
 ## Functions
 
-- secondsToFormattedTime
+/**
+ * Returns a readable time string given a number of seconds
+ * @param {number} seconds 
+ * @returns {string} formattedTime (HH:MM:SS)
+ */
+secondsToFormattedTime = (seconds) => {...}
+
+
+/**
+ * Returns the number of seconds given a formatted time string
+ * @param {string} formattedTime
+ * @returns {number} seconds
+*/
+formattedTimeToSeconds = (formattedTime) => {...}
+
+
+/**
+ * Converts an AudioBuffer to a Blob
+ * @param {AudioBuffer} audioBuffer
+ * @param {string} type
+ * @returns {Blob}
+ */
+audioBufferToBlob = (audioBuffer, type) => {...}
+
+
+Additionally used in audioBufferToBlob:
+
+encodeWAV, floatTo16BitPCM, writeString

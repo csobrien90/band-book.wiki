@@ -6,10 +6,23 @@ This document provides a guide for developers who are interested in contributing
 
 ## Development Environment Setup
 
+Getting started with development on the Band Book project is quick and easy. Simply clone this repository and open the index.html file in your browser to view the project. Alternatively, you can use a local development server to serve the index file (I use the Live Server extension in VSCode).
+
+If you are really trying to help out, you may need the additional dependent repositories (band-book.wiki, bb-feedback-function, bb-admin-dashboard). These dependent repositories are not required for development on the Band Book project. You do not need to ever look at those; but, if you do, you can clone them into the root directory of this repository and they will be ignored by the .gitignore file.
+
 
 ## Development Workflow
 
+The project management and development workflow for the Band Book project is based on the GitHub flow model:
 
+1. Find an issue to work on in this repository's [Issues tab](https://github.com/csobrien90/band-book/issues) or create a new issue for a feature or bug fix.
+2. Fork the repository to your GitHub account.
+3. Create a new branch for your work based on the `main` branch.
+4. Make your changes and commit them to your branch.
+5. Push your branch to your fork on GitHub.
+6. Create a pull request from your branch to the `main` branch of this repository.
+7. Wait for feedback and approval on your pull request.
+8. Once approved, your changes will be merged into the `main` branch.
 
 ## Code Style Guide
 
@@ -35,3 +48,5 @@ Variables, functions, files, and other identifiers should be named in a way that
 
 
 ## Resources
+
+- GitHub Flow: https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-a-project
