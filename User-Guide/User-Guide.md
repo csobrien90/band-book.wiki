@@ -42,6 +42,8 @@ All data is stored locally in your browser. Your songs, markers, and settings pe
 
 ### Tutorials
 
+🚧 Under Construction 🚧
+
 This section will include step-by-step guides for common workflows such as:
 
 - Learning a song by ear  
