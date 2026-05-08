@@ -1,5 +1,7 @@
 ## Table of Contents
 
+🚧 Under Construction 🚧
+
 - Brand Concept/Identity
 - Design Elements
 	- Colors

@@ -1,12 +1,13 @@
 ## Application Overview
 
-The BandBook application is a tool for ear musicians. It is designed to help users learn songs by ear, transcribe, practice, study, and share and collaborate with others.
+BandBook is a web-based audio tool designed for musicians who learn and work by ear. It enables users to study recordings, create and organize markers, loop segments, and break down songs for transcription, practice, and collaboration. BandBook is mobile-friendly and works offline, allowing users to access and use their materials anywhere without relying on a connection. At its core, BandBook combines an interactive audio player with a flexible marker system, allowing users to treat audio as structured, navigable data rather than a linear track.
 
-## Techincal Approach
+## Technical Approach
 
-On the technical side, this application has a complete (and arguably overzealous) commitment to modern web standards. The stack is comprised of exclusively modern vanilla HTML5, CSS3, and JavaScript (ES6+). All JavaScript is written in an Object-Oriented Programming (OOP) style and type safety is enforced through JSDoc comments. The application is local first and uses IndexedDB for data storage.
+BandBook is built entirely with modern web standards using vanilla HTML, CSS, and JavaScript (ES6+). The application follows an object-oriented design, with type safety enforced through JSDoc annotations. The system is local-first: all user data is stored in the browser using IndexedDB. This allows the application to function without a backend, provides fast access to large audio files, and enables full data portability through import/export.
+
 
 ## Resources
 
-[Site Home](https://bandbook.s3.us-east-2.amazonaws.com/index.html)
-[Repository Home](https://github.com/csobrien90/band-book)
+- [Live Application](https://bandbook.app)
+- [Repository](https://github.com/csobrien90/band-book)

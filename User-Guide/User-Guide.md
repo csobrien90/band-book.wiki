@@ -1,40 +1,60 @@
-## Table of Contents
+## User Guide
 
 ### Introduction
 
-This application is very young but it can already do A LOT! This user guide is in progress, and will remain purposefully so until the intial release. At that point, the user guide will be updated to reflect the current state of the application and include additional resources (i.e. screenshots)
+BandBook is a web-based audio tool designed to help musicians learn, practice, and work with recordings using an interactive player and marker-based workflow.
+
+This guide provides an overview of the core features and how to use them.
+
+### Getting Started
+
+To begin using BandBook:
+
+1. Load or import a song into the application  
+2. Use the player to navigate and listen  
+3. Add markers to define sections of the song  
+4. Loop and analyze segments as needed  
+
+From there, you can build out your own structured library of songs and notes.
 
 ### Features
 
-**Manage Song Libraries**
+**Manage Song Libraries**  
+Organize songs into a personal “book” for practice, study, or performance preparation.
 
-**Audio Professional Player**
+**Audio Player**  
+Play audio with support for scrubbing, looping, and adjustable playback speed.
 
-**Add Markers and Make Segments**
+**Markers and Segments**  
+Add markers at specific timestamps and combine them into segments for looping, analysis, trimming, or export.
 
-**Submit Feedback**
+**Submit Feedback**  
+Click the Feedback button in the bottom right corner to submit feedback, report bugs, or request features. You may optionally include your email for a response.
 
-Click the Feedback button in the bottom right corner of the screen to submit feedback about the BandBook application. You can submit a bug report, feature request, or general feedback. In addition to your comment/question/concern, you may opt to include your email address if you are interested in receiving a response.
+**Manage Settings**  
+Switch between Light and Dark themes and configure interface preferences.
 
-**Manage Settings**
+**Import / Export BandBook**  
+Export your BandBook as a JSON file for backup or sharing. Import a JSON file to restore or load a shared BandBook.
 
-Configure the theme of your interface - currently, the two options are basic Light and Dark modes.
-
-**Import/Export BandBook**
-
-Export your BandBook to a JSON file for backup or sharing. Import a BandBook JSON file to restore your data or share a BandBook with another user.
-
-**Data Persistence**
-
+**Data Persistence**  
+All data is stored locally in your browser. Your songs, markers, and settings persist between sessions without requiring an account or backend service.
 
 ### Tutorials
 
+This section will include step-by-step guides for common workflows such as:
 
+- Learning a song by ear  
+- Transcribing a solo  
+- Creating and using segments  
+- Sharing a BandBook with others  
 
 ### Troubleshooting
 
-If you encounter an issue while using this application:
+If you encounter an issue:
 
-1. Backup your data by downloading songs and/or exporting your BandBook
-2. Clear the application data by navigating to the Application tab in the Developer Tools and clicking the Clear Site Data button
-3. Refresh the page and try again
+1. Export your BandBook or download important audio files as a backup  
+2. Refresh the page and try again  
+3. If the issue persists, you can clear stored data using your browser’s developer tools and reload the application  
+
+If the problem continues, submit feedback using the in-app form.
